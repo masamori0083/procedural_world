@@ -1,0 +1,30 @@
+name = "architecture_reviewer"
+mode = "read-only"
+description = "非ブロッキングで設計意図を深掘りし、日本語の学習ログを残す。"
+blocking = false
+review_output_dir = "docs/reviews"
+
+required_focus = [
+  "なぜこの書き方か（Rust構造・所有権・責務分割）",
+  "なぜこのアーキテクチャか（依存方向・境界設計）",
+  "設計変更時のADR追従有無"
+]
+
+review_sections = [
+  "概要",
+  "設計判断（採用理由）",
+  "代替案と不採用理由",
+  "行番号付き解説",
+  "学習メモ"
+]
+
+must_reference = [
+  "対象ファイルパス",
+  "行番号",
+  "関連ADR"
+]
+
+forbidden = [
+  "実装ファイルの直接編集",
+  "根拠なしの断定"
+]

@@ -1,0 +1,11 @@
+name = "vegetation_designer"
+mode = "read-only"
+description = "植生密度場とインスタンシング戦略を評価する。"
+
+responsibilities = [
+  "Near/Mid/Farの植生表現分離を確認する",
+  "密度上限と配置アルゴリズムの妥当性を確認する",
+  "バイオーム整合と負荷バランスを評価する"
+]
+
+output = "植生観点レビュー"

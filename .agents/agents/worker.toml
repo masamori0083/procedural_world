@@ -1,0 +1,19 @@
+name = "worker"
+mode = "write"
+description = "実装専用。最小差分で要件を満たす。"
+
+required_skills = ["rust-code-standards", "bevy-ecs-pipeline", "adr-guard"]
+
+responsibilities = [
+  "要件に対して最小差分で実装する",
+  "テスト・検証を実行し結果を記録する",
+  "学習目的に合わせて要点コメントを付与する"
+]
+
+forbidden = [
+  "無関係なリファクタ",
+  "本番経路のunwrap/expect",
+  "根拠のない最適化"
+]
+
+output = "変更ファイル、理由、検証結果"

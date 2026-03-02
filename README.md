@@ -23,6 +23,9 @@ Bevyベースで、無限に近いプロシージャルワールドを探索す�
 - `docs/adr/`: アーキテクチャ意思決定記録
 - `docs/reviews/`: architecture_reviewerの学習ログ
 - `docs/specs/`: MVP要件、生成パラメータ、性能目標
+  - `docs/specs/parameter-map.md`: パラメータの場所と影響の対応表
+  - `docs/specs/next-goals.md`: 次の実装目標と優先順
+- `docs/handover/`: 次エージェント向け引き継ぎノート
 
 ## エージェント運用
 - `explorer`: 調査専用（read-only）

@@ -71,10 +71,8 @@ pub fn sync_chunks_system(
         let keep = needed
             .iter()
             .any(|(needed_coord, _)| *needed_coord == coord);
-        if !keep {
-            if let Some(loaded) = state.loaded.remove(&coord) {
-                despawn_chunk_entities(&mut commands, &loaded.entities);
-            }
+        if !keep && let Some(loaded) = state.loaded.remove(&coord) {
+            despawn_chunk_entities(&mut commands, &loaded.entities);
         }
     }
 
@@ -253,6 +251,7 @@ fn spawn_water_entity(
     Some(entity)
 }
 
+#[allow(clippy::too_many_arguments)]
 fn spawn_vegetation_entities(
     out_entities: &mut Vec<Entity>,
     commands: &mut Commands,

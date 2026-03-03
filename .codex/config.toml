@@ -5,28 +5,28 @@ skills = true
 [agents]
 max_threads = 8
 max_depth = 5
-default_role = "worker"
+# default_role = "worker"
 
-[roles.explorer]
-config_file = ".agents/agents/explorer.toml"
+[agents.explorer]
+config_file = "../.agents/agents/explorer.toml"
 
-[roles.worker]
-config_file = ".agents/agents/worker.toml"
+[agents.worker]
+config_file = "../.agents/agents/worker.toml"
 
-[roles.perf_monitor]
-config_file = ".agents/agents/perf_monitor.toml"
+[agents.perf_monitor]
+config_file = "../.agents/agents/perf_monitor.toml"
 
-[roles.terrain_architect]
-config_file = ".agents/agents/terrain_architect.toml"
+[agents.terrain_architect]
+config_file = "../.agents/agents/terrain_architect.toml"
 
-[roles.hydro_engineer]
-config_file = ".agents/agents/hydro_engineer.toml"
+[agents.hydro_engineer]
+config_file = "../.agents/agents/hydro_engineer.toml"
 
-[roles.vegetation_designer]
-config_file = ".agents/agents/vegetation_designer.toml"
+[agents.vegetation_designer]
+config_file = "../.agents/agents/vegetation_designer.toml"
 
-[roles.architecture_reviewer]
-config_file = ".agents/agents/architecture_reviewer.toml"
+[agents.architecture_reviewer]
+config_file = "../.agents/agents/architecture_reviewer.toml"
 
 [skills]
 project_skills_dir = ".agents/skills"

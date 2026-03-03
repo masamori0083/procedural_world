@@ -47,6 +47,7 @@ pub struct PlayerConfig {
     pub walk_speed_mps: f32,
     pub run_speed_mps: f32,
     pub look_sensitivity: f32,
+    pub eye_height_m: f32,
 }
 
 #[derive(Debug, Clone)]
@@ -201,6 +202,7 @@ impl Default for WorldConfig {
                 walk_speed_mps: 12.0,
                 run_speed_mps: 30.0,
                 look_sensitivity: 0.12,
+                eye_height_m: 1.7,
             },
             scene: SceneConfig {
                 sun_illuminance: 18_000.0,
